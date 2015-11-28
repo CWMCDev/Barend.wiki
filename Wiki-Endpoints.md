@@ -29,3 +29,12 @@ Key | Variable
 **URL Params** | **Required** <br> `user: String Prefixing "CC" _OR_ user: Int`<br> `pass: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"periode":1,"classes":[{"line":0,"title":"Nederlandse taal en literatuur","text":"NETL","grades":["9.4","8.4","6.8"]}]}`
 **Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `Wrong Password or Username!`
+
+Key | Variable
+--- | --- 
+**Title** | Get Presention
+**URL** | /portal/students/presention/:user/:pass
+**Method** | GET
+**URL Params** | **Required** <br> `user: String Prefixing "CC" _OR_ user: Int`<br> `pass: String`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"presentie":[{"week":"31","dagen":{"Maandag":[{"uur":1,"status":" "}]}}]}`
+**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `Wrong Password or Username!`
