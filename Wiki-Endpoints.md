@@ -2,10 +2,19 @@ Barend has several endpoints mostly for parsing the leerlingen.candea.nl website
 
 # zPortal
 Key | Variable
---- | --- | ---
+--- | --- 
 **Title** | Set Token
 **URL** | /zportal/settoken/:key
-**Method** | POST
-**URL Params** | **Required** `id: String`
+**Method** | GET
+**URL Params** | **Required** <br> `key: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "token": "46q...asb014c7mo3kv" }`
 **Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"Deze code is niet correct"}`
+
+Key | Variable
+--- | --- 
+**Title** | Get schedule
+**URL** | /zportal/schedule/:week?token=:token
+**Method** | GET
+**URL Params** | **Required** <br> `token: String`<br> `week: Int`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `To Be Added`
+**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `To Be Added`
