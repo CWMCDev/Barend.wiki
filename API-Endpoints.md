@@ -16,8 +16,8 @@ Key | Variable
 **URL** | /zportal/schedule/:week/:token
 **Method** | GET
 **URL Params** | **Required** <br> `token: String`<br> `week: Int`
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `To Be Added`
-**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `To Be Added`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 132229, "start": 1448264700, "end": 1448267400, "subjects": [ "schk" ], "teachers": [ "stn" ], "groups": [ "v6.schk1" ], "locations": [ "s206" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 2, "endTimeSlot": 2, "branch": "candea", "branchOfSchool": null, "created": 1447403308, "lastModified": 1447403308, "hidden": false, "appointmentInstance": 36561, "new": false }]```
+**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The token is incorrect"}`
 
 # Leerlingen Portal
 
