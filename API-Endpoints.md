@@ -13,7 +13,7 @@ Key | Variable
 Key | Variable
 --- | --- 
 **Title** | Get schedule
-**URL** | /zportal/schedule/:week?token=:token
+**URL** | /zportal/schedule/:week/:token
 **Method** | GET
 **URL Params** | **Required** <br> `token: String`<br> `week: Int`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `To Be Added`
