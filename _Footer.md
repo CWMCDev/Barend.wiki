@@ -1,0 +1,2 @@
+This wiki and all its content is protected by the [LICENSE](https://github.com/CWMCDev/Barend/blob/master/LICENCE).
+Although the maintainers of this wiki and its repository try their best to keep this wiki and repository up-to-date we cannot be held responsible for any false or outdated information in this wiki.
