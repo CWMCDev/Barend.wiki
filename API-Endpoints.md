@@ -17,7 +17,7 @@ Key | Variable
 **Method** | GET
 **URL Params** | **Required** <br> `token: String`<br> `week: Int` `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]```
-**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The token is incorrect"}`
+**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"Wrong Password or Username!"}`
 
 # Leerlingen Portal
 
