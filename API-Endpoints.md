@@ -16,7 +16,7 @@ Key | Variable
 **URL** | /zportal/schedule/:week/:token/:user/:pass
 **Method** | GET
 **URL Params** | **Required** <br> `token: String`<br> `week: Int` `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 132229, "start": 1448264700, "end": 1448267400, "subjects": [ "schk" ], "teachers": [ "stn" ], "groups": [ "v6.schk1" ], "locations": [ "s206" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 2, "endTimeSlot": 2, "branch": "candea", "branchOfSchool": null, "created": 1447403308, "lastModified": 1447403308, "hidden": false, "appointmentInstance": 36561, "new": false }]```
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]```
 **Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The token is incorrect"}`
 
 # Leerlingen Portal
