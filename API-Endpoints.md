@@ -16,10 +16,10 @@ Key | Variable
 **URL** | /zportal/schedule/:week
 **Method** | GET
 **URL Params** | **Required** <br> `week: Int`
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]```
+**Success Response** | **Example**: (If Student is logged in on student portal) <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]``` <br>**Example**: (If Student is not logged in on student portal) <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false }]```
 **Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The used code is invalid"}`
 
-# Leerlingen Portal
+# Student Portal
 
 Key | Variable
 --- | --- 
@@ -33,7 +33,7 @@ Key | Variable
 Key | Variable
 --- | --- 
 **Title** | Get Presention
-**URL** | /portal/students/classlist
+**URL** | /portal/students/logout
 **Method** | GET
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `Logout Succesfull`
 
@@ -59,3 +59,4 @@ Key | Variable
 **URL** | /portal/students/classlist
 **Method** | GET
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
+**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
