@@ -50,7 +50,7 @@ Key | Variable
 **Title** | Get Presention
 **URL** | /portal/students/presention
 **Method** | GET
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ` "presentie": [ { "week": "31", "dagen": { "Maandag": [ { "hour": 1, "status": "" }]}}]`
 **Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
 
 Key | Variable
@@ -58,4 +58,4 @@ Key | Variable
 **Title** | Get Presention
 **URL** | /portal/students/classlist
 **Method** | GET
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `Logout Succesfull`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
