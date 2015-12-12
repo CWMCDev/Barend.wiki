@@ -28,22 +28,20 @@ Key | Variable
 **Method** | GET
 **URL Params** | **Required** <br> `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `Login Succesfull`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `Wrong Password or Username!`<br> 
+**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Wrong Password or Username!"}`<br> 
 
 Key | Variable
 --- | --- 
 **Title** | Get Grades
-**URL** | /portal/students/grades/:user/:pass
+**URL** | /portal/students/grades
 **Method** | GET
-**URL Params** | **Required** <br> `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"periode":1,"classes":[{"line":0,"title":"Nederlandse taal en literatuur","text":"NETL","grades":["9.4","8.4","6.8"]}]}`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `Wrong Password or Username!`<br>_Or_<br>_Code_: 401 <br> _Content_: `Please set username and password first`
+**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
 
 Key | Variable
 --- | --- 
 **Title** | Get Presention
-**URL** | /portal/students/presention/:user/:pass
+**URL** | /portal/students/presention/
 **Method** | GET
-**URL Params** | **Required** <br> `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"presentie":[{"week":"31","dagen":{"Maandag":[{"uur":1,"status":" "}]}}]}`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `Wrong Password or Username!`<br>_Or_<br>_Code_: 401 <br> _Content_: `Please set username and password first`
+**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
