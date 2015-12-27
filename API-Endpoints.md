@@ -20,43 +20,34 @@ Key | Variable
 **Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The used code is invalid"}`
 
 # Student Portal
-
 Key | Variable
 --- | --- 
-**Title** | Login
-**URL** | /portal/students/login/:user/:pass
+**Title** | Register
+**URL** | /auth/register/:user/:password
 **Method** | GET
-**URL Params** | **Required** <br> `user: String Prefixing "CC"` _OR_ `user: Int`<br> `pass: String`
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `Login Succesfull`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Wrong Password or Username!"}`<br> 
-
-Key | Variable
---- | --- 
-**Title** | Get Presention
-**URL** | /portal/students/logout
-**Method** | GET
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `Logout Succesfull`
+**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `password: String`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "token": "4DPTqkSNIPdvBZId2gwC3UFeJ8M" }`
 
 Key | Variable
 --- | --- 
 **Title** | Get Grades
-**URL** | /portal/students/grades
+**URL** | /portal/students/grades/:user/:token
 **Method** | GET
+**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"periode":1,"classes":[{"line":0,"title":"Nederlandse taal en literatuur","text":"NETL","grades":["9.4","8.4","6.8"]}]}`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
 
 Key | Variable
 --- | --- 
 **Title** | Get Presention
-**URL** | /portal/students/presention
+**URL** | /portal/students/presention/:user/:token
 **Method** | GET
+**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ` "presentie": [ { "week": "31", "dagen": { "Maandag": [ { "hour": 1, "status": "" }]}}]`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
 
 Key | Variable
 --- | --- 
-**Title** | Get Presention
-**URL** | /portal/students/classlist
+**Title** | Get Class list
+**URL** | /portal/students/classlist/:user/:token
 **Method** | GET
+**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
-**Error Response** | **Example**: <br> _Code_: 401 <br> _Content_: `{"error":"Please login first"}`
