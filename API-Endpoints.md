@@ -60,3 +60,11 @@ Key | Variable
 **Method** | GET
 **URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
+
+Key | Variable
+--- | --- 
+**Title** | Get Profile
+**URL** | /portal/students/profile/:user/:token
+**Method** | GET
+**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "student": { "name": " Chris Witteveen ", "studentnumber": "111748", "class": "V6E", "birthdate": "28-04-1998", "phonenumbers": { "home": " 026-3117020 ", "mobile": " " } }, "adress": { "street": "Heilweg 36", "zipcode": "6932KJ", "place": "WESTERVOORT" }, "mentor": { "name": " A. Steenbergen ", "abbreviation": "Stn", "email": "a.steenbergen@candea.nl" }, "Profile": { "profile": "Atheneum NT-NG", "code": "0174", "abbreviation": "ATH-NTNG", "year": "4 5 6" } }
