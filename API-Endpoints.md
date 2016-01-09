@@ -13,10 +13,19 @@ Key | Variable
 Key | Variable
 --- | --- 
 **Title** | Get schedule
-**URL** | /zportal/schedule/:week
+**URL** | /zportal/schedule/:type/:id/:week/:token
 **Method** | GET
-**URL Params** | **Required** <br> `week: Int`
+**URL Params** | **Required** <br> `type: String - must be one of following: student, teacher, room, class, subject` <br> `id: String - must be a matching one to type` <br> `week: Int` <br> `token: String`
 **Success Response** | **Example**: (If Student is logged in on student portal) <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]``` <br>**Example**: (If Student is not logged in on student portal) <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false }]```
+**Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The used code is invalid"}`
+
+Key | Variable
+--- | --- 
+**Title** | Get schedule
+**URL** | /zportal/schedule/:week/:token/:user/:userToken
+**Method** | GET
+**URL Params** | **Required** <br> `week: Int` <br> `token: String` <br> `user: String Prefixing "CC"` <br> `userToken: String - Token you get from portal auth`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: ```[ { "id": 162871, "start": 1448866800, "end": 1448869500, "subjects": [ "wi" ], "teachers": [ "pfs" ], "groups": [ "k3b" ], "locations": [ "p151" ], "type": "lesson", "remark": "", "valid": true, "cancelled": false, "modified": false, "moved": false, "changeDescription": "", "startTimeSlot": 1, "endTimeSlot": 1, "branch": "candea", "branchOfSchool": null, "created": 1448375540, "lastModified": 1448375540, "hidden": false, "appointmentInstance": 53058, "new": false, "dayOfWeek": "Maandag", "status": "aanw" }]```
 **Error Response** | **Example**: <br> _Code_: 403 <br> _Content_: `{"error":"The used code is invalid"}`
 
 # Student Portal
