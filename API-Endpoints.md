@@ -40,9 +40,9 @@ Key | Variable
 Key | Variable
 --- | --- 
 **Title** | Get Grades
-**URL** | /portal/students/grades/:user/:token
+**URL** | /portal/students/grades/:period/:user/:token
 **Method** | GET
-**URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
+**URL Params** | **Required** <br> 'period: Int'<br> `user: String Prefixing "CC"` <br> `token: String`
 **Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{"periode":1,"classes":[{"line":0,"title":"Nederlandse taal en literatuur","text":"NETL","grades":["9.4","8.4","6.8"]}]}`
 
 Key | Variable
