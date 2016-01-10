@@ -59,7 +59,7 @@ Key | Variable
 **URL** | /portal/students/classlist/:user/:token
 **Method** | GET
 **URL Params** | **Required** <br> `user: String Prefixing "CC"` <br> `token: String`
-**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Indy van der Berg ", "id": "112005" }]}`
+**Success Response** | **Example**: <br> _Code_: 200 <br> _Content_: `{ "classList": [ { "name": " Chris Witteveen ", "id": "111748" }]}`
 
 Key | Variable
 --- | --- 
